@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="hw3">
+    <resource name="FSharpSignatureData.hw3" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.hw3" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.hw3" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.hw3" action="remove"></resource>
+    <resource name="FSharpOptimizationData.hw3" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.hw3" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.hw3" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.hw3" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.hw3" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.hw3" action="remove"></resource>
+  </assembly>
+</linker>

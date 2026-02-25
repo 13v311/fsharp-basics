@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1tMiGVBngVw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pookm\\OneDrive\\Desktop\\cs341hw\\hw3\\hw3.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pookm\\.nuget\\packages\\fsharp.core\\10.0.103\\fsharp.core.10.0.103.nupkg.sha512"
+  ],
+  "logs": []
+}
